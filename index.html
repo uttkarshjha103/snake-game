@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🐍 Snake Game</h1>
+        
+        <div class="game-info">
+            <div class="score-display">
+                <span class="label">Score:</span>
+                <span id="score">0</span>
+            </div>
+            <div class="status-display" id="status">Press Space to Start</div>
+        </div>
+        
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+        
+        <div class="controls">
+            <h3>Controls</h3>
+            <div class="control-grid">
+                <div class="control-item">
+                    <span class="key">↑ ↓ ← →</span>
+                    <span class="desc">Arrow Keys</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">W A S D</span>
+                    <span class="desc">Move Snake</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">Space</span>
+                    <span class="desc">Pause/Resume</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">R / Enter</span>
+                    <span class="desc">Restart</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="mobile-controls" id="mobileControls">
+            <div class="dpad">
+                <button class="btn-up" id="btnUp">↑</button>
+                <div class="dpad-middle">
+                    <button class="btn-left" id="btnLeft">←</button>
+                    <button class="btn-right" id="btnRight">→</button>
+                </div>
+                <button class="btn-down" id="btnDown">↓</button>
+            </div>
+            <button class="btn-pause" id="btnPause">⏸ Pause</button>
+        </div>
+        
+        <footer>
+            <p>Made with ❤️ | Play and enjoy!</p>
+        </footer>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>

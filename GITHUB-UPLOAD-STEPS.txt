@@ -1,0 +1,80 @@
+========================================
+HOW TO UPLOAD YOUR SNAKE GAME TO GITHUB
+========================================
+
+Your files are ready! Follow these steps:
+
+STEP 1: CREATE GITHUB ACCOUNT (if you don't have one)
+------------------------------------------------------
+1. Go to: https://github.com
+2. Click "Sign up"
+3. Create your account (it's free!)
+
+
+STEP 2: CREATE NEW REPOSITORY
+------------------------------
+1. After logging in, click the "+" icon (top right)
+2. Click "New repository"
+3. Repository name: snake-game
+4. Description: Classic Snake Game - Play in Browser
+5. Make it PUBLIC (so it can be a website)
+6. DO NOT check "Add a README file"
+7. Click "Create repository"
+
+
+STEP 3: UPLOAD YOUR FILES
+--------------------------
+You'll see a page with instructions. Choose "uploading an existing file":
+
+1. Click "uploading an existing file" link
+2. Drag these 3 files from your folder:
+   - index.html
+   - style.css
+   - game.js
+   - README.md (optional)
+3. Add commit message: "Add Snake Game files"
+4. Click "Commit changes"
+
+
+STEP 4: ENABLE GITHUB PAGES (Make it Live!)
+--------------------------------------------
+1. In your repository, click "Settings" (top menu)
+2. Scroll down and click "Pages" (left sidebar)
+3. Under "Source", select "main" branch
+4. Click "Save"
+5. Wait 1-2 minutes
+6. Your game will be live at:
+   https://YOUR-USERNAME.github.io/snake-game
+
+
+ALTERNATIVE: USE GIT COMMANDS (Advanced)
+-----------------------------------------
+If you prefer using commands, run these in your terminal:
+
+git remote add origin https://github.com/YOUR-USERNAME/snake-game.git
+git branch -M main
+git push -u origin main
+
+(Replace YOUR-USERNAME with your actual GitHub username)
+
+
+YOUR FILES LOCATION:
+--------------------
+C:\Users\UttkarshJha\git init\snake-game-web
+
+
+NEED HELP?
+----------
+If you get stuck, just tell me which step you're on and I'll help!
+
+
+QUICK OPTION: Use GitHub Desktop (Easier!)
+-------------------------------------------
+1. Download GitHub Desktop: https://desktop.github.com
+2. Install and sign in
+3. Click "Add" → "Add existing repository"
+4. Choose: C:\Users\UttkarshJha\git init\snake-game-web
+5. Click "Publish repository"
+6. Then enable GitHub Pages in Settings
+
+========================================
